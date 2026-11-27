@@ -24,6 +24,7 @@ const APPS_WITHOUT_ADS_OR_FIREBASE = [
   "Unscramble For Kids",
   "Dog Game: Doodle Pup",
   "Ludo",
+  "Ludo Unbiased",
   "Couple Quest",
   "Connect Dots",
   "Parachute Rescue",
