@@ -24,6 +24,8 @@ const APPS_WITHOUT_ADS_OR_FIREBASE = [
   "Unscramble For Kids",
   "Dog Game: Doodle Pup",
   "Tap & Drag Games: Kid",
+  "Colouring for Kids",
+  "Arrow Game: Sketch",
   "Ludo",
   "Ludo Unbiased",
   "Couple Quest",
