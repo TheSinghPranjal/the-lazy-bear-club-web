@@ -26,6 +26,7 @@ const APPS_WITHOUT_ADS_OR_FIREBASE = [
   "Tap & Drag Games: Kid",
   "Colouring for Kids",
   "Arrow Game: Sketch",
+  "Sand Sort Puzzle",
   "Ludo",
   "Ludo Unbiased",
   "Couple Quest",
